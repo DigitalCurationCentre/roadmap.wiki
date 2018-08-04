@@ -31,7 +31,7 @@ A contact email address is required. This will be used to alert you to requests 
 ### Providing feedback on plans
 The "Organisation details" page contains a second tab: "Request feedback." This is where you can enable the functionality for users at your organisation to request feedback on their plans. If enabled, users will see a button to "Request feedback" on the Share tab while writing their plan. 
 
-When they click the button they will receive an automated email notification (provided by an administrator in the Subject and Message fields below). We suggest that you include details about who will respond to the request and on what timeline. Also note that the sample message below contains special values for the user name %{user_name} and plan name %{plan_name}. If you include these in the message they will automatically populate with the appropriate user name and plan name for each request.
+When they click the button they will receive an automated email notification (provided by an administrator in the Subject and Message fields below). This message will also display on-screen. We suggest that you include details about who will respond to the request and on what timeline. Also note that the sample message below contains special values for the user name %{user_name} and plan name %{plan_name}. If you include these in the message they will automatically populate with the appropriate user name and plan name for each request.
 
 ![Request feedback](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/plan-feedback.png)
 
