@@ -1,4 +1,4 @@
-# Granting administrator privileges
+## Granting administrator privileges
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organisation. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 
 ![Edit privileges](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/edit-privileges.PNG)
@@ -12,7 +12,7 @@ Manage organisation details: edit organisational details (name, URLs, contact em
 Use API: provides you with an API token and grants rights to harvest info from the tool
 
 --------------------------
-# Customising your institutional profile
+### Customising your institutional profile
 Select "Organisation details" from the Admin features dropdown menu. Add/edit information to display to your affiliated users in the organisational branding banner. 
 
 A contact email address is required. This will be used to alert you to requests for feedback on plans from users at your institution/organisation, if the feature is enabled.
