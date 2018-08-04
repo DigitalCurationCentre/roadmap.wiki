@@ -39,6 +39,6 @@ Guidance can also be provided for a specific question. If you create your own te
 ![Template guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/template-guidance.PNG)
 
 
-Guidance can also be provided for specific funder questions. This can be useful where the guidance will only be relevant in one context e.g. in response to MRC's question about local policies. Guidance can be added to individual questions by customising funder templates. Please bear in mind that you will need to check and update these annotations each time funder templates change.
+Guidance can also be provided for specific funder questions. This can be useful where the guidance will only be relevant in one context e.g. in response to MRC's question about local policies. Guidance can be added when customising funder templates. Please bear in mind that you will need to check and update these annotations each time funder templates change.
 
 ![Guidance by question](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/guidance-by-question.PNG)
