@@ -1,4 +1,4 @@
-## Granting administrator privileges
+### Granting administrator privileges
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organisation. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 
 ![Edit privileges](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/edit-privileges.PNG)
@@ -21,7 +21,7 @@ A contact email address is required. This will be used to alert you to requests 
 
 -------------------
 
-# Providing feedback on plans
+### Providing feedback on plans
 The "Organisation details" page contains a second tab: "Request feedback." This is where you can enable the functionality for users at your organisation to request feedback on their plans. If enabled, users will see a button to "Request feedback" on the Share tab while writing their plan. When they click the button they will receive an automated email notification (provided by an administrator in the Subject and Message fields below). We suggest that you include details about who will respond to the request and on what timeline. Also note that the sample message below contains special values for the user name %{user_name} and plan name %{plan_name}. If you include these in the message they will automatically populate with the appropriate user name and plan name for each request.
 
 ![Request feedback](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/plan-feedback.png)
