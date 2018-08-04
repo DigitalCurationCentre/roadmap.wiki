@@ -1,3 +1,9 @@
+### Index
+
+[Granting administrator privileges](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#granting-administrator-privileges)
+[Customising your institutional profile](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#customising-institutional-profile)
+[Providing feedback on plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#providing-feedback-on-plans)
+-------------------
 ### Granting administrator privileges
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organisation. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 
