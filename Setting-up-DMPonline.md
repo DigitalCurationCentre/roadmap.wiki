@@ -1,7 +1,9 @@
 ### Index
 
 [Granting administrator privileges](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#granting-administrator-privileges)
+
 [Customising your institutional profile](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#customising-institutional-profile)
+
 [Providing feedback on plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#providing-feedback-on-plans)
 -------------------
 ### Granting administrator privileges
