@@ -1,4 +1,4 @@
-![DMPonline logo](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/DMPonline-logo.jpg)
+![DMPonline logo](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/DMPonline-logo-horizontal.PNG)
 
 [DMPonline](https://dmponline.dcc.ac.uk) is the Digital Curation Centre's data management planning tool. It provides tailored guidance and example answers to help researchers develop data management plans.
 
