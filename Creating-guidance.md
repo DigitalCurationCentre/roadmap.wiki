@@ -30,6 +30,13 @@ Click to "Create guidance" and fill in the form below. Enter your guidance in th
 
 You can publish and unpublish individual pieces of guidance and entire guidance groups. This gives you the flexibility to draft and edit guidance before making it public.
 
+Guidance for your organisation will be presented to users whenever they have selected your organisation from
+the dropdown list in the ‘create plan’ wizard. Users can choose to switch on/off guidance and change selections to add other institutions or guidance groups via the "Project details" page as they draft their plan.
+
+![Plan guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Plan-guidance.PNG)
+
+
+
 ---------------------------
 
 ### Question-specific guidance 
