@@ -1,10 +1,24 @@
 ### Index
 
+* [Accessing administrator functions](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#accessing-administrator-functions)
 * [Granting administrator privileges](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#granting-administrator-privileges)
 * [Customising your institutional profile](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#customising-your-institutional-profile)
 * [Providing feedback on plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#providing-feedback-on-plans)
 
 -------------------
+### Accessing administrator functions
+
+If you would like to customise DMPonline, please [contact the DCC](mailto:dmponline@dcc.ac.uk) to request administrator access. Once you have administrator privileges, you will see an additional menu as shown below. This has several items:
+
+* "Plans" provides access to all institutional Data Management Plans. You can view individual plans and download metadata on them all.
+* "Templates" allows you to create your own templates and customise funder templates
+* "Guidance" allows you to create themed guidance to apply across all templates in the tool
+* "Organisational details" allows you to edit your profile by adding logos and links, and enable the DMP feedback / review option
+* "Users" allows you to see details for all users in your organisation
+* "Usage" provides statistics on the number of users and plans created per month by users in your organisation
+
+![Admin access](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Admin-access.png)
+
 ### Granting administrator privileges
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organisation. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 
