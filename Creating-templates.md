@@ -2,8 +2,8 @@
 
 * [Create a template](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#create-a-template)
 * [Add a phase](https://github.com/DigitalCurationCentre/roadmap/wiki//Creating-templates#add-a-phase)
-* [Add section(s)](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-section(s))
-* [Add question(s)](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-question(s))
+* [Add section(s)](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-section)
+* [Add question(s)](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-question)
 * [Publish your template](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#publish-your-template)
 ----------------------------
 
