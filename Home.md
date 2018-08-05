@@ -4,6 +4,6 @@
 
 The tool can be customised by institutions so they can add their own templates and guidance. [Request administrator permissions](mailto:dmponline@dcc.ac.uk) to do this, and consult the user guide below.
 
-### [Help for administrators]()
+### [Help for administrators](https://github.com/DigitalCurationCentre/roadmap/wiki/Help-for-administrators)
 
 
