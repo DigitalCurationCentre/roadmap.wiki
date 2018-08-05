@@ -58,6 +58,8 @@ Continue to add sections and questions as needed to complete your template.
 ---------------------------
 ### Publish your template
 
-While editing the template you can click the "Preview" button in the upper right of the phase area to see how it would appear to researchers. When you are satisfied with your template, the final step is to publish it. Click "View all templates" to return to the main Templates list. Select "Publish" or "Publish changes" from the Actions menu next to the appropriate template. Now your template will be available to users from your organisation. You can make changes to the template at any time; just note that this will create a new version that you must publish for the changes to be reflected for users creating new plans.
+While editing the template you can click the "Preview" button in the upper right of the phase area to see how it would appear to researchers. When you are satisfied with your template, the final step is to publish it. 
+
+Click "View all templates" to return to the main Templates list. Select "Publish" or "Publish changes" from the Actions menu next to the appropriate template. Now your template will be available to users from your organisation. You can make changes to the template at any time; just note that this will create a new version that you must publish for the changes to be reflected for users creating new plans.
 
 ![Publish template](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/publish-template.png)
