@@ -1,6 +1,6 @@
-Themes are used within DMPonline to overlay guidance on to questions. Questions are tagged with common themes e.g. data type or data sharing, so that generic guidance on these themes from institutions, disciplines and other sources can be drawn in.
+Themes are used within DMPonline to overlay guidance on to questions. Questions are tagged with common themes so that generic guidance on these themes from institutions, disciplines and other sources can be drawn in.
 
-The 14 themes used in the tool are noted below with the generic guidance provided by the DCC and UC3.
+The 14 themes used in the tool are noted below with the generic guidance provided by the DCC.
 
 The themes used in the tool were reduced from 29 to 14 in 2017 following community consultation. Legacy guidance for themes that were removed was combined under the main related theme for institutions to re-edit. You can see further details of how the themes were merged on the [roadmap wiki](https://github.com/DMPRoadmap/roadmap/wiki/Themes#theme-changes)
 
