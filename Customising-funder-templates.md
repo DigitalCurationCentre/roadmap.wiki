@@ -30,6 +30,7 @@ Click the bar to "Add a new section" below the funder questions and then add que
 ![Custom section](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/custom-section.PNG)
 
 When you are finished customising, do not forget to publish your customisation by selecting "Publish" from the Actions menu next to the customised template.
+
 ---------------
 ### Transfer customisations
 
