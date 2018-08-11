@@ -16,27 +16,25 @@ A complete list of funder templates is available in the Customisable templates t
 
 There are two kinds of question-level customisations:
 
-* Example answer: You can provide an example answer for a specific question (e.g., about specific metadata standards or institutional repository details). This will be displayed below the question as a researcher is writing a plan based on that template.
-* Guidance: You can provide additional guidance text that will appear in the panel to the right of the question for that template. This is in addition  to any themed guidance that may display so is for specific information for that particular question.
+* **Example answer**: You can provide an example answer for a specific question (e.g. about specific metadata standards or institutional repository details). This will be displayed below the question as a researcher is writing a plan based on that template.
+* **Guidance**: You can provide additional guidance text that will appear in the panel to the right of the question. This is in addition to any themed guidance that may display so is for specific information for that particular question.
 
 ![Annotations](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/annotations.PNG)
 -----------------------
 ### Add sections
 
-You can also create additional sections with questions that will appear as part of funder templates. Once section can be added to the start of a funder template. If you need more than one, or prefer your questions to appear later, multiple sections can be added to the end of a funder template.
+You can also create additional sections with questions that will appear as part of funder templates. One section can be added to the start of a funder template. If you need more than one, or prefer your questions to appear later, multiple sections can be added to the end of a funder template.
 
-Click the bar to "Add a new section" below the funder questions and then add questions as you would when creating a template.
+Click the bar to "Add a new section" below the funder questions and then add questions as you would when creating a template. You can drag and drop your custom sections to decide where to position them. 
 
 ![Custom section](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/custom-section.PNG)
-
-You can drag and drop your custom sections to decide where to position them. 
 
 When you are finished customising, do not forget to publish your customisation by selecting "Publish" from the Actions menu next to the customised template.
 
 -----------------
 ### Transfer customisations
 
-When a funder template is updated by a DMPonline Administrator, any customisations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customised it. Click the link in the Actions menu to "Transfer customisation."
+When a funder template is updated by a DMPonline Administrator, any customisations you have created must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customised it. Click the link in the Actions menu to "Transfer customisation" This will copy your annotations and sections through to the new version of the template.
 
 ![Transfer customisation](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/transfer-customisation.png)
 
