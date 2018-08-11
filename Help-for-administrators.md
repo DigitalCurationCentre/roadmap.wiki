@@ -12,7 +12,7 @@ This section explains how to create, edit and publish your own templates.
 
 ### [Customising funder templates]() 
 
-Since most users will be responding to funder requirements, we encourage you to add guidance and example answers to these. If there is information you need to collect that funders don't ask, you can also add institutional sections and questions to funder templates.
+This section explains how to add questions, guidance and example answers to funder templates.
 
 ### [Review usage]()
 
