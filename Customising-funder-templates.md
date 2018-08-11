@@ -3,7 +3,7 @@
 * [Add annotations](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#add-annotations)
 * [Add sections](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#add-sections)
 * [Transfer customisation](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#transfer-customisations)
-
+---------------
 Since most users will be responding to funder requirements, we encourage you to add guidance and example answers to these. When users are creating a DMP, they will be presented with a funder template if one is available rather than the institutional template. If there is information you need to collect that funders don't ask, you can add institutional sections and questions to funder templates.
 
 ### Add annotations
@@ -20,7 +20,7 @@ There are two kinds of question-level customisations:
 * **Guidance**: You can provide additional guidance text that will appear in the panel to the right of the question. This is in addition to any themed guidance that may display so is for specific information for that particular question.
 
 ![Annotations](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/annotations.PNG)
------------------------
+---------------
 ### Add sections
 
 You can also create additional sections with questions that will appear as part of funder templates. One section can be added to the start of a funder template. If you need more than one, or prefer your questions to appear later, multiple sections can be added to the end of a funder template.
@@ -30,8 +30,7 @@ Click the bar to "Add a new section" below the funder questions and then add que
 ![Custom section](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/custom-section.PNG)
 
 When you are finished customising, do not forget to publish your customisation by selecting "Publish" from the Actions menu next to the customised template.
-
------------------
+---------------
 ### Transfer customisations
 
 When a funder template is updated by a DMPonline Administrator, any customisations you have created must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customised it. Click the link in the Actions menu to "Transfer customisation" This will copy your annotations and sections through to the new version of the template.
