@@ -1,8 +1,8 @@
 ### Index
 
-* Add annotations
-* Add sections
-* Transfer customisation
+* [Add annotations](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#add-annotations)
+* [Add sections](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#add-sections)
+* [Transfer customisation](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#transfer-customisations)
 
 Since most users will be responding to funder requirements, we encourage you to add guidance and example answers to these. When users are creating a DMP, they will be presented with a funder template if one is available rather than the institutional template. If there is information you need to collect that funders don't ask, you can add institutional sections and questions to funder templates.
 
