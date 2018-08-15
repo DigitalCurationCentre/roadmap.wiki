@@ -6,18 +6,18 @@ This section explains how to access the admin dashboard, add logos and links to 
 
 This section explains how to create guidance by theme, or to add guidance to specific questions.
 
-### [Creating templates]()
+### [Creating templates](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates)
 
 This section explains how to create, edit and publish your own templates. 
 
-### [Customising funder templates]() 
+### [Customising funder templates](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates) 
 
 This section explains how to add questions, guidance and example answers to funder templates.
 
-### [Review usage]()
+### [Review usage](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage)
 
 This section explains how to use the usage dashboard and view institutional plans.
 
-### [Themes]()
+### [Themes](https://github.com/DigitalCurationCentre/roadmap/wiki/Themes)
 
 This section outlines the themes used in DMPonline and how the questions in each funder template are tagged with this to help you create and overlay themed guidance.
