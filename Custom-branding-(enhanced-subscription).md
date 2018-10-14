@@ -1,4 +1,4 @@
-Below is a list of the different elements of the stylesheet you can customise by selecting your own colours
+Below is a list of the different elements of display you can customise by selecting your own colours
 
 | Element                             | Variable name                         | Default value                                   | Description                                                  |
 | ------------------------------------| --------------------------------------| ------------------------------------------------| -------------------------------------------------------------|
