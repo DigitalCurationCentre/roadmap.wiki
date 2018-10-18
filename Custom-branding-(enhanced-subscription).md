@@ -1,4 +1,4 @@
-Below is a list of the different elements of display you can customise by selecting your own colours
+Below is a list of the different elements of display you can customise by selecting your own values
 
 | Element                             | Variable name                         | Default value                                   | Description                                                  |
 | ------------------------------------| --------------------------------------| ------------------------------------------------| -------------------------------------------------------------|
