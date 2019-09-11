@@ -1,4 +1,7 @@
 # Conditional Questions Guide
+## Does this affect creating templates? 
+Only if you want it to. If you don't want to add conditions to your questions, don't ever click the _Add Conditions_ button and your experience will be no different.
+
 ## What are they?
 Whenever an option-based question is created there now exists the option of adding actions of your choice in response to certain answers to these questions. The two main action types are removing future questions and sending an email once this answer is submitted. 
 
@@ -18,4 +21,4 @@ If an email condition is set, an email will be sent* upon saving this answer.
 *Email delivery will begin on 13th Sep 19. 
 
 ## How will plans look once completed?
-Emails will not affect the plan. If questions are removed then they will also not be visible from the plan, regardless of question or plan format. We will likely hide empty sections in the plan as well. 
+Emails will not affect the plan. If questions are removed then they will also not be visible from the plan, regardless of question or plan format. Empty sections will be hidden in the plan as well (from the second deployment). 
