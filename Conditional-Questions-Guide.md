@@ -17,8 +17,7 @@ Both condition types can be easily added and removed, and once saved will be dis
 
 ## What's it like to create a plan using a template with conditions?
 Nothing will differ from the usual plan creation experience unless a question option is selected that a condition has been added to. If questions are to be removed/hidden, these questions will slide away upon saving the answer and the number of answers/questions in each phase and section will be updated. Sections no longer containing a question will be disabled but still visible. We may soon a notification similar to that of answer saved/saving alerting the user of what questions are no longer visible if this would be of help.
-If an email condition is set, an email will be sent* upon saving this answer. 
-*Email delivery will begin on 13th Sep 19. 
+If an email condition is set, an email will be sent upon saving this answer. 
 
 ## How will plans look once completed?
 Emails will not affect the plan. If questions are removed then they will also not be visible from the plan, regardless of question or plan format. Empty sections will be hidden in the plan as well (from the second deployment). 
