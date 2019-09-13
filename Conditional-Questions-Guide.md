@@ -11,7 +11,7 @@ Firstly, create all the questions you intend to use for your template (this will
 ### Remove questions
 If you choose the condition type _remove_ then the next dropdown will consist of all the subsequent questions in the template. Here, whenever a plan using this template saves an answer to this question with this question option (set) the ticked questions will be hidden from the plan - no longer requiring a response.
 ### Adding notification email
-If you choose the condition type _add webhook_ a form will be opened. Use this to customise the email you would like to be sent upon submission of this answer to this question. Click _Create_ (or outside the form) to save the email, the x in the top right to discard, and enter (if not adding the message) to save the entire question. This can be edited easily with the button _edit email_. Note, details of the researcher name, question answer, question, plan, template, and DMPOnline email-signature are already included in the email.
+If you choose the condition type _add webhook_ a form will be opened. Use this to customise the email you would like to be sent upon submission of this answer to this question. Click _Create_ (or outside the form) to save the email, the x in the top right to discard, and enter (if not adding the message) to save the entire question. This can be edited easily with the button _edit email_. Note, details of the researcher name, question answer, question, plan, template, and DMPonline email-signature are already included in the email.
 
 Both condition types can be easily added and removed, and once saved will be displayed in the question summary within the section editing. 
 
