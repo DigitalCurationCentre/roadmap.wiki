@@ -1,3 +1,5 @@
+![DMPonline logo](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/DMPonline-logo.png)
+
 ### [Setting up DMPonline](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline)
 
 This section explains how to access the admin dashboard, add logos and links to brand the site, grant others admin privileges and configure settings to offer feedback on plans.
