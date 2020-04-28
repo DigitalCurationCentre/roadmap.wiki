@@ -16,7 +16,7 @@ The first step in applying conditional questions is to draft your entire templat
 
 You need to save your question and set the options before you can apply conditions on these.
 
-![Save options](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Save-options.PNG)
+![Save options](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Save-options.png)
 
 --------------------------
 
@@ -46,7 +46,7 @@ When users answer questions with conditions, they will be notified of the action
 
 Any removed questions are also removed from the progress bar counter and the DMP download.
 
-If you don't see the conditions, please check you have published your changes. Here's how to [publish your template](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#publish-your-template).
+If you don't see the conditions, please check you have [published your template](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#publish-your-template).
 
 --------------------------
 ### Planned extensions
