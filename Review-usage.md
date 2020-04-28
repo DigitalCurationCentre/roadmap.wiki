@@ -21,6 +21,6 @@ Select "Plans from the Admin features dropdown menu. You will see a list of all 
 
 When DMPs have been submitted for feedback, you will also be able to leave comments on plans. Submitted plans will appear in the Notifications panel at the top of the page. 
 
-![Plans](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Plans.PNG)
+![Plans](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/plans.PNG)
 
 Plans created by users from your organisation that are set to public visibility will appear in the main Public plans list. Those set to organisational visibility will appear in the Organisational plans table on My dashboard, where you can download a PDF.
