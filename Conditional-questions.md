@@ -16,7 +16,7 @@ The first step in applying conditional questions is to draft your entire templat
 
 You need to save your question and set the options before you can apply conditions on these.
 
-![Save options](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/save-options.PNG)
+![Save options](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Save-options.PNG)
 
 --------------------------
 
@@ -40,8 +40,8 @@ If you want to set an email notification, for example to be alerted to large dat
 
 When users answer questions with conditions, they will be notified of the action that occurs as below. This will flag that questions have been removed or email notifications sent.
 
-![Remove questions](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/remove-questions.png)
-![Email notice](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/email-notice.png)
+![Remove questions](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Remove-questions.png)
+![Email notice](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Email-notice.png)
 
 Any removed questions are also removed from the progress bar counter and the DMP download.
 
