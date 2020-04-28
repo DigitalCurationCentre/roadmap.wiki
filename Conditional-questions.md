@@ -1,9 +1,9 @@
 ### Index
 
-* [How to begin](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#create-a-template)
-* [Adding conditions](https://github.com/DigitalCurationCentre/roadmap/wiki//Creating-templates#add-a-phase)
-* [How this appears to users](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-sections)
-* [Planned extensions](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates#add-questions)
+* [How to begin](https://github.com/DigitalCurationCentre/roadmap/wiki/Conditional-questions#how-to-begin)
+* [Adding conditions](https://github.com/DigitalCurationCentre/roadmap/wiki/Conditional-questions#adding-conditions)
+* [How this appears to users](https://github.com/DigitalCurationCentre/roadmap/wiki/Conditional-questions#how-this-appears-to-users)
+* [Planned extensions](https://github.com/DigitalCurationCentre/roadmap/wiki/Conditional-questions#planned-extensions)
 ----------------------------
 
 Conditional questions allow you to reduce the number of things you ask in the DMP by skipping questions. For example, if you determine that the research project is not creating or using any sensitive data, then you may not need to ask any detailed ethical questions.
