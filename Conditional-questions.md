@@ -12,7 +12,8 @@ You can set conditions on any question with controlled options e.g. radio button
 
 ### How to begin
 
-The first step in applying conditional questions is to draft your entire template. This may seem counter-intuitive, but in order to add conditions, you need to have the other questions saved in order to specify that you wish to remove them. If you are unfamiliar with how to do this, see the [Creating templates](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates) section of the manual
+The first step in applying conditional questions is to draft your entire template. This may seem counter-intuitive, but in order to add conditions, you need to have the other questions saved in order to specify that you wish to remove them. 
+If you are unfamiliar with how to edit templates, see the [Creating templates](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-templates) section of the manual
 
 You need to save your question and set the options before you can apply conditions on these.
 
