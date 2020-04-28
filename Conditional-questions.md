@@ -26,7 +26,7 @@ You need to save your question and set the options before you can apply conditio
 
 Once you have your questions saved, you will see the option to "Add conditions." Clicking this button allows you to do two things:
 1. Select a question or series of questions to be removed in response to a single option or combination of options
-2. Set an email notification to be sent in response to a specific answer
+2. Set an email notification to be sent in response to a single option or combination of options
 
 In the screengrab below you will see how conditions can be set. 
 ![Multiple options](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Multiple-options.png)
