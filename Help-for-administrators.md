@@ -12,6 +12,10 @@ This section explains how to create guidance by theme, or to add guidance to spe
 
 This section explains how to create, edit and publish your own templates. 
 
+### [Conditional questions](https://github.com/DigitalCurationCentre/roadmap/wiki/Conditional-questions)
+
+This sections explains how to apply conditions to questions in your template to remove unnecessary questions based on user responses
+
 ### [Customising funder templates](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates) 
 
 This section explains how to add questions, guidance and example answers to funder templates.
