@@ -41,8 +41,8 @@ If you want to set an email notification, for example to be alerted to large dat
 
 When users answer questions with conditions, they will be notified of the action that occurs as below. This will flag that questions have been removed or email notifications sent.
 
-![Remove questions](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Remove-questions.png)
-![Email notice](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Email-notice.png)
+![Remove questions](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Remove-questions.PNG)
+![Email notice](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Email-notice.PNG)
 
 Any removed questions are also removed from the progress bar counter and the DMP download.
 
