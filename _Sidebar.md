@@ -24,6 +24,6 @@
   * [Transfer customisations](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#transfer-customisations)
 * [Review usage](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage)
   * [Download plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#transfer-customisations)
-  * [Usage dashboard](https://github.com/DigitalCurationCentre/roadmap/wiki/Customising-funder-templates#transfer-customisations)
+  * [Usage dashboard](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage#usage-dashboard)
 * [Themes](https://github.com/DigitalCurationCentre/roadmap/wiki/Themes)
 * [Custom branding -enhanced subscription](https://github.com/DigitalCurationCentre/roadmap/wiki/Custom-branding-(enhanced-subscription))
