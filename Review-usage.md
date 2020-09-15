@@ -1,7 +1,7 @@
 ### Index
 
-* [Usage dashboard]()
-* [Download plans]()
+* [Usage dashboard](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage#usage-dashboard)
+* [Download plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage#download-plans)
 -----------------
 
 Usage information for your organisation is available in two areas of the Admin features menus: "Usage" and "Plans."
