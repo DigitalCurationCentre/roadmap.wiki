@@ -26,13 +26,14 @@ Select "Users" from the Admin features dropdown menu. You will see a list of all
 
 ![Edit privileges](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/edit-privileges.PNG)
 
-You will see a list of 5 privileges that you can grant individually, or you can check the top-level box to grant all privileges at once. Uncheck the boxes and click Save to remove privileges.
+You will see a list of 6 privileges that you can grant individually, or you can check the top-level box to grant all privileges at once. Uncheck the boxes and click Save to remove privileges.
 
 Manage user privileges: assign privileges to others in your organisation; you can only assign the privileges you have yourself
 Manage templates: create new organisational templates, edit existing ones, and customise funder templates
 Manage guidance: create and edit guidance
 Manage organisation details: edit organisational details (name, URLs, contact email, logo)
 Use API: provides you with an API token and grants rights to harvest info from the tool
+Review plans: allow your colleagues to provide feedback on the plans through the comment section 
 
 --------------------------
 ### Customising your institutional profile
