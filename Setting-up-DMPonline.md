@@ -24,7 +24,7 @@ If you would like to customise DMPonline, please [contact the DCC](mailto:dmponl
 ### Granting administrator privileges
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organisation. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 
-![Edit privileges](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/edit-privileges.PNG)
+![Edit privileges](https://user-images.githubusercontent.com/47178106/108093015-2d64d700-7075-11eb-9f16-9504e4544682.png)
 
 You will see a list of 6 privileges that you can grant individually, or you can check the top-level box to grant all privileges at once. Uncheck the boxes and click Save to remove privileges.
 
