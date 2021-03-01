@@ -1,0 +1,14 @@
+We have a list of bugs in our private repository. These changes do not affect every single tenant, but we are aware of few. If you are affected by these bugs or some others, please get in touch with us at dmponline@dcc.ac.uk so we can add it to our list. 
+
+There is a list of bugs we are aware of and we work through: 
+
+* Branding for some customised clients does not appear, or colouring appears as black 
+* Changing password is causing issue to some
+* For some institutions the feedback email is not going through 
+* Last edited date for plans shows 19 February 2021
+* DMPonline pages, visibility changing for org view threw error message 
+* Automated emails that are sent from DMPonline are very generic
+* There are few download issues from usage stats page
+* DMPRoadmap text appears instead of DMPonline on the Welcome Page
+* API certificates 
+* Shibboleth/Institutional log-in is not working
