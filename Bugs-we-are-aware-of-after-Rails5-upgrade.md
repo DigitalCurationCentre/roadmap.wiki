@@ -12,3 +12,4 @@ There is a list of bugs we are aware of and we work through:
 * DMPRoadmap text appears instead of DMPonline on the Welcome Page
 * API certificates 
 * Shibboleth/Institutional log-in is not working
+* Filtering out test plans and selecting period of 12 months returns 0
