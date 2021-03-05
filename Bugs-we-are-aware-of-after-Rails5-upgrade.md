@@ -9,6 +9,7 @@ There is a list of bugs we are aware of and we work through:
 * DMPonline pages, visibility changing for org view threw error message 
 * Automated emails that are sent from DMPonline are very generic
 * There are few download issues from usage stats page
+* Usage stats are not updated 
 * DMPRoadmap text appears instead of DMPonline on the Welcome Page
 * API certificates 
 * Shibboleth/Institutional log-in is not working
