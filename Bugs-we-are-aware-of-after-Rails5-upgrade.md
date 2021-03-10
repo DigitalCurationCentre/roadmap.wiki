@@ -8,6 +8,7 @@ There is a list of bugs we are aware of and we work through:
 * Changing password is causing issue to some
 * For some institutions the feedback email is not going through 
 * Last edited date for plans shows 19 February 2021
+* Plans created by name cannot be searched for 
 * DMPonline pages, visibility changing for org view threw error message 
 * Automated emails that are sent from DMPonline are very generic
 * There are few download issues from usage stats page
