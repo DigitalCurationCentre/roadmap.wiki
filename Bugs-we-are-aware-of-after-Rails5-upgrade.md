@@ -4,6 +4,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 
 * Branding for some customised clients does not appear, or colouring appears as black 
 * Sharing a plan throws an error
+* Notification not received when review was completed
 * Guidance throws an error issue
 * Last edited date for plans shows 19 February 2021
 * Plans created by name cannot be searched for 
