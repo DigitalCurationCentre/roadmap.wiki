@@ -3,6 +3,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 There is a list of bugs we are aware of and we work through: 
 
 * Branding for some customised clients does not appear, or colouring appears as black 
+* Sharing a plan throws an error
 * Guidance throws an error issue
 * Changing password is causing issue to some
 * For some institutions the feedback email is not going through 
