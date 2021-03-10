@@ -1,6 +1,6 @@
 We have a list of bugs in our private repository. Also please note that these changes do not affect every single tenant. If you are affected by these bugs or others, please get in touch with us at dmponline@dcc.ac.uk so we can add it to our list. 
 
-There is a list of bugs we are aware of and we work through: 
+**# There is a list of bugs we are aware of and we work through: **
 
 * Branding for some customised clients does not appear, or colouring appears as black 
 * Sharing a plan throws an error
