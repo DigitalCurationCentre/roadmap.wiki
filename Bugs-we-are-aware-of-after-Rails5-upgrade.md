@@ -6,7 +6,6 @@ There is a list of bugs we are aware of and we work through:
 * Sharing a plan throws an error
 * Guidance throws an error issue
 * Changing password is causing issue to some
-* For some institutions the feedback email is not going through 
 * Last edited date for plans shows 19 February 2021
 * Plans created by name cannot be searched for 
 * DMPonline pages, visibility changing for org view threw error message 
@@ -17,3 +16,5 @@ There is a list of bugs we are aware of and we work through:
 * API certificates 
 * Shibboleth/Institutional log-in is not working
 * Filtering out test plans and selecting period of 12 months returns 0
+* Contact us page throws error to some
+* For some institutions the feedback email is not going through - seems to be fixed now 
