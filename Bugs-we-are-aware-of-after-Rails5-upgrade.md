@@ -17,6 +17,6 @@ There is a list of bugs we are aware of and we work through:
 * Filtering out test plans and selecting period of 12 months returns 0
 * Contact us page throws error to some
 
-**Fixed **
+# **Fixed**
 * For some institutions the feedback email is not going through 
 * Changing password is causing issue to some
