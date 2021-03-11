@@ -1,4 +1,4 @@
-We have a list of bugs in our private repository. Also please note that these changes do not affect every single tenant. If you are affected by these bugs or others, please get in touch with us at dmponline@dcc.ac.uk so we can add it to our list. 
+We have a list of bugs in our private repository. Also please note that these changes do not affect every single tenant. If you are affected by these bugs or others, please get in touch with us at dmponline@dcc.ac.uk so we can add it to our list. You can also vote on the following link: http://www.tricider.com/brainstorming/2TFfHsmr9Ml to add your email address so we can notify you once this is fixed. 
 
 # **There is a list of bugs we are aware of and we work through:**
 
