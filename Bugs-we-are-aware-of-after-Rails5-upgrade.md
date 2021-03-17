@@ -2,7 +2,6 @@ We have a list of bugs in our private repository. Also please note that these ch
 
 # **There is a list of bugs we are aware of and we work through:**
 
-* Last edited date for plans shows 19 February 2021
 * Plans created by name cannot be searched for 
 * Automated emails that are sent from DMPonline are very generic
 * There are few download issues from usage stats page
@@ -14,6 +13,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 * Contact us page throws error to some
 
 # **Fixed**
+* Last edited date for plans shows 19 February 2021
 * For some institutions the feedback email is not going through 
 * Changing password is causing issue to some
 * Branding for some customised clients does not appear, or colouring appears as black 
