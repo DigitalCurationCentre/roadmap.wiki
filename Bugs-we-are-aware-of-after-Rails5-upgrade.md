@@ -12,7 +12,6 @@ We have a list of bugs in our private repository. Also please note that these ch
 * Shibboleth/Institutional log-in is not working
 * Filtering out test plans and selecting period of 12 months returns 0
 * Contact us page throws error to some
-* When admins create a table in the template it does show properly to the users
 
 # **Fixed**
 * Last edited date for plans shows 19 February 2021
