@@ -2,7 +2,6 @@ We have a list of bugs in our private repository. Also please note that these ch
 
 # **There is a list of bugs we are aware of and we work through:**
 
-* RoR implementation clean up of duplicate organisations, brining current clients to their correct institutions
 * Sharing a plan with a new user has bugs in the workflow
 * Plans created by name cannot be searched for 
 * Automated emails that are sent from DMPonline are very generic
@@ -15,6 +14,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 * Contact us page throws error to some
 
 # **Fixed**
+* RoR implementation clean up of duplicate organisations, brining current clients to their correct institutions
 * Last edited date for plans shows 19 February 2021
 * For some institutions the feedback email is not going through 
 * Changing password is causing issue to some
