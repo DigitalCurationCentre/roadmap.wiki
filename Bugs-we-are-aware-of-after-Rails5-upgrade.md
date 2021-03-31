@@ -13,6 +13,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 * Filtering out test plans and selecting period of 12 months returns 0
 * Contact us page throws error to some
 * New account creation throws an error to four branded tenants
+* It is not possible to search through my dashboard for plans
 
 # **Fixed**
 * RoR implementation clean up of duplicate organisations, brining current clients to their correct institutions
