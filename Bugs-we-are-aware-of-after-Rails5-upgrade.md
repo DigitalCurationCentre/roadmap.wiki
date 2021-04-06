@@ -3,6 +3,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 # **There is a list of bugs we are aware of and we work through:**
 
 * Sharing a plan with a new user has bugs in the workflow
+* Creating new account is not possible for some
 * Plans created by name cannot be searched for 
 * Automated emails that are sent from DMPonline are very generic
 * There are few download issues from usage stats page
