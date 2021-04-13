@@ -4,9 +4,8 @@ We have a list of bugs in our private repository. Also please note that these ch
 
 * Sharing a plan with a new user has bugs in the workflow
 * Creating new account is not possible for some
-* Plans created by name cannot be searched for 
 * Automated emails that are sent from DMPonline are very generic
-* There are few download issues from usage stats page
+* There are few download issues from usage stats page - https://github.com/DMPRoadmap/roadmap/pull/2866
 * Usage stats are not updated 
 * DMPRoadmap text appears instead of DMPonline on the Welcome Page
 * API certificates 
@@ -17,6 +16,7 @@ We have a list of bugs in our private repository. Also please note that these ch
 * It is not possible to search through my dashboard for plans
 
 # **Fixed**
+* Plans created by name cannot be searched for 
 * RoR implementation clean up of duplicate organisations, brining current clients to their correct institutions
 * Last edited date for plans shows 19 February 2021
 * For some institutions the feedback email is not going through 
