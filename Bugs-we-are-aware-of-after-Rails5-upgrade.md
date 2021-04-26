@@ -3,10 +3,10 @@ We have a list of bugs in our private repository. Also please note that these ch
 # **There is a list of bugs we are aware of and we work through:**
 
 * API certificates & other API related issues
-* Shibboleth/Institutional log-in is not working for some 
 * Few institution specific bugs
 
 # **Fixed**
+* Shibboleth/Institutional log-in is not working for some 
 * It is not possible to search through my dashboard for plans
 * Automated emails that are sent from DMPonline are very generic
 * DMPRoadmap text appears instead of DMPonline on the Welcome Page
