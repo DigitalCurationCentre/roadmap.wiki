@@ -17,4 +17,10 @@ Subscribing organisations and funding partners can: 
 
 ### [Help for administrators](https://github.com/DigitalCurationCentre/roadmap/wiki/Help-for-administrators)
 
+***
+
+* ### Get in touch with us at dmponline@dcc.ac.uk
+* ### [Subscribe](https://t.co/crl3bpvmdv?amp=1) to our newsletter
+
+
 
