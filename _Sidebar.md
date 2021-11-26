@@ -1,5 +1,5 @@
-# About DMPonline & accessing admin rights
-* [About DMPonline & accessing admin rights](https://github.com/DigitalCurationCentre/roadmap/wiki#help-for-administrators)
+# About DMPonline 
+* [About DMPonline](https://github.com/DigitalCurationCentre/roadmap/wiki#help-for-administrators)
 
 # Help for administrators
 * [Setting up DMPonline](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline)
