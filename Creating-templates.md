@@ -69,6 +69,6 @@ Once you have published a template, this will remain active and visible to end u
 If you want to make changes, you can edit the existing template at any time. This will create a secondary unpublished version, but your original will remain active. When you are ready to publish the changes, the new version will replace the earlier one. You will have to go through the actions>publish changes in order for the changes to appear to your users. You can know that the changes were not published if there is a red icon with a pen next to the 'Published' status. 
 ![Publish changes](https://user-images.githubusercontent.com/47178106/143595948-da024268-c7e1-43ac-864b-7e4bd0ecc3f5.jpg)
 
-**Users will always be provided with the latest published version of your template.**
+_**Users will always be provided with the latest published version of your template.**_
 
 If you want to create a second template similar to another, you can "copy" template to generate a clone to edit rather than starting again from scratch.
