@@ -19,7 +19,7 @@ Select "Templates" from the Admin features dropdown menu and click the "Create t
 
 Enter a title for the template and optional description. We recommend not using "template" in the title as this will result in redundant use of the term where automated messages appear throughout DMPonline.
 
-![New template](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/new-template.PNG)
+![New template](https://user-images.githubusercontent.com/47178106/143594650-88d66faa-3d2b-46c3-acd5-2ed6abd725d5.png)
 
 --------------------------
 
