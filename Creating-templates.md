@@ -27,7 +27,7 @@ Enter a title for the template and optional description. We recommend not using 
 
 After saving your template details, click the second tab to "Add new phase." Most templates only have a single phase. If this is the case, we recommend using the title "Data Management Plan." Multi-phase templates are useful if a data management plan is required at different stages of a project (e.g. before a project begins and after data have been collected and deposited in a repository).
 
-![Add phase](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Add-phase.png)
+![Add phase](https://user-images.githubusercontent.com/47178106/143594851-982a1a67-c653-4004-87eb-96fdd1e46a82.png)
 
 ------------------------
 
