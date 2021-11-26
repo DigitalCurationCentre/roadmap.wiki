@@ -6,7 +6,7 @@
    * [Accessing administrator functions](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#accessing-administrator-functions)
   * [Granting administrator privileges](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#granting-administrator-privileges)
   * [Customising your institutional profile](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#customising-your-institutional-profile)
-  * [Providing feedback on plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Setting-up-DMPonline#providing-feedback-on-plans)
+* [Providing Feedback on Plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Providing-Feedback-on-Plans)
 * [Creating guidance](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-guidance)
   * [Themed guidance](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-guidance#themed-guidance)
   * [Question-specific guidance](https://github.com/DigitalCurationCentre/roadmap/wiki/Creating-guidance#question-specific-guidance)
