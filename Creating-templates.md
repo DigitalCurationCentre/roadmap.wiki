@@ -15,7 +15,7 @@ A template can have one or more phases. For example, you may have an initial DMP
 
 Select "Templates" from the Admin features dropdown menu and click the "Create template" button. You can create multiple templates depending on your local needs e.g. a generic institutional template and one for PhD students. 
 
-![Create template](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Create-template.PNG)
+![Create template](https://user-images.githubusercontent.com/47178106/143594308-63197bf2-89ed-48ea-a755-5a0f4bd12f94.jpg)
 
 Enter a title for the template and optional description. We recommend not using "template" in the title as this will result in redundant use of the term where automated messages appear throughout DMPonline.
 
