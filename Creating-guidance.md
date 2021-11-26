@@ -6,9 +6,9 @@
 
 There are 14 themes that represent the most common topics addressed in data management plans (e.g., Data format, Metadata & documentation, Data repository). Themes work like tags to associate questions and guidance. Questions within a template can be tagged with one or more themes (see the inventory of Funder template themes). Administrators can then create guidance by theme to apply their advice over all templates at once. This alleviates the need to update guidance each time a new version of a template is released.
 
-For example, most funder templates include a question about data sharing. In the screenshot below, the Glasgow guidance with the theme "Data sharing" would appear next to every question across all templates tagged with this theme.
+For example, most funder templates include a question about data sharing. In the screenshot below, the DMPonline-tutorials guidance with the theme "Data sharing" would appear next to every question across all templates tagged with this theme.
 
-![Data sharing](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/data-sharing.PNG)
+![Data sharing](https://user-images.githubusercontent.com/47178106/143592199-ec6ad71b-63dd-460c-b5d8-60c864ee729e.png)
 
 There are 3 basic steps to creating themed guidance:
 
@@ -33,7 +33,7 @@ You can publish and unpublish individual pieces of guidance and entire guidance 
 Guidance for your organisation will be presented to users whenever they have selected your organisation from
 the dropdown list in the ‘create plan’ wizard. Users can choose to switch on/off guidance and change selections to add other institutions or guidance groups via the "Project details" page as they draft their plan.
 
-![Plan guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Plan-guidance.PNG)
+![Plan guidance](https://user-images.githubusercontent.com/47178106/143593495-c16a86d5-d56c-42f7-a2a8-dae4ade381c6.jpg)
 
 
 
