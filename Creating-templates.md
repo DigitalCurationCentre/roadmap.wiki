@@ -62,8 +62,13 @@ While editing the template you can click the "Preview" button in the upper right
 
 Click "View all templates" to return to the main Templates list. Select "Publish" or "Publish changes" from the Actions menu next to the appropriate template. 
 
-![Publish template](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/publish-template.png)
+![Publish template](https://user-images.githubusercontent.com/47178106/143595311-f0174f83-fd69-4623-aa4e-153d5945d608.jpg)
 
-Once you have published a template, this will remain active and visible to end users until you unpublish it. If you want to make changes, you can edit the existing template at any time. This will create a secondary unpublished version, but your original will remain active. When you are ready to publish the changes, the new version will replace the earlier one. Users will always be provided with the latest published version of your template.
+Once you have published a template, this will remain active and visible to end users until you unpublish it. 
+
+If you want to make changes, you can edit the existing template at any time. This will create a secondary unpublished version, but your original will remain active. When you are ready to publish the changes, the new version will replace the earlier one. You will have to go through the actions>publish changes in order for the changes to appear to your users. You can know that the changes were not published if there is a red icon with a pen next to the 'Published' status. 
+![Publish changes](https://user-images.githubusercontent.com/47178106/143595948-da024268-c7e1-43ac-864b-7e4bd0ecc3f5.jpg)
+
+**Users will always be provided with the latest published version of your template.**
 
 If you want to create a second template similar to another, you can "copy" template to generate a clone to edit rather than starting again from scratch.
