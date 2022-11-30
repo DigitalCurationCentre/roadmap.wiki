@@ -29,6 +29,9 @@
   * [Download plans](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage#download-plans)
   * [Usage dashboard](https://github.com/DigitalCurationCentre/roadmap/wiki/Review-usage#usage-dashboard)
 * [Themes](https://github.com/DigitalCurationCentre/roadmap/wiki/Themes)
+* [API Documentation](https://github.com/DMPRoadmap/roadmap/wiki/API-documentation)
+  * [API V0](https://github.com/DMPRoadmap/roadmap/wiki/API-V0-Documentation)
+  * [API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-Documentation-V1)
 
 # Custom branding
 * [Custom branding -enhanced subscription](https://github.com/DigitalCurationCentre/roadmap/wiki/Custom-branding-(enhanced-subscription))
