@@ -32,6 +32,6 @@ This section explains how to use the usage dashboard and view institutional plan
 
 This section outlines the themes used in DMPonline and how the questions in each funder template are tagged with this to help you create and overlay themed guidance.
 
-### [API Documentation](https://github.com/DigitalCurationCentre/roadmap/wiki/Themes)
+### [API Documentation](https://github.com/DMPRoadmap/roadmap/wiki/API-documentation)
 
 This section explains how to use V0 and V1 of the APIs.
