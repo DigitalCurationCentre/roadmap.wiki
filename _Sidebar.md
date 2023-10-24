@@ -31,7 +31,7 @@
 * [Themes](https://github.com/DigitalCurationCentre/roadmap/wiki/Themes)
 * [API Documentation](https://github.com/DMPRoadmap/roadmap/wiki/API-documentation)
   * [API V0](https://github.com/DMPRoadmap/roadmap/wiki/API-V0-Documentation)
-  * [API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-Documentation-V1)
+  * [API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-V1-Documentation)
 
 # Custom branding
 * [Custom branding -enhanced subscription](https://github.com/DigitalCurationCentre/roadmap/wiki/Custom-branding-(enhanced-subscription))
